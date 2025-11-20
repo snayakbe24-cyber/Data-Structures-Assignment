@@ -1,18 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-/*
-Problem: Duplicate each occurrence of the number 2 in an array.
-- Shifting happens to the right.
-- The array size remains the same (elements beyond last index are lost).
-
-Approach:
-1. Traverse the array.
-2. When you find a 2, shift all elements to the right by 1.
-3. Place another 2 next to it.
-4. Skip over the duplicated 2 to avoid infinite duplication.
-*/
-
 void duplicateTwos(vector<int> &arr) {
     int n = arr.size();
 
@@ -49,3 +37,4 @@ int main() {
 
     return 0;
 }
+
