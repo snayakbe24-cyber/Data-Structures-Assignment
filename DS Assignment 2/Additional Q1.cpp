@@ -1,17 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-/*
-Problem: Count pairs (i, j) such that i < j and |arr[i] - arr[j]| = k
-
-Approach:
-1. Sort the array
-2. Use two pointers (i, j) to find pairs
-   - If difference == k → count++
-   - If difference < k → move j++
-   - If difference > k → move i++
-*/
-
 int countPairsWithDiffK(vector<int> &arr, int k) {
     sort(arr.begin(), arr.end());  // Sort array for two-pointer technique
     int n = arr.size();
@@ -53,4 +42,5 @@ int main() {
 
     return 0;
 }
+
 
