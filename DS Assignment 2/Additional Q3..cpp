@@ -1,16 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-/*
-Problem: Check if two strings are anagrams.
-Definition: Two strings are anagrams if one can be rearranged to form the other.
-
-Approach:
-1. If lengths differ → not anagrams.
-2. Use frequency count for each character (since only lowercase letters).
-3. Compare frequencies.
-*/
-
 bool areAnagrams(string s1, string s2) {
     if (s1.size() != s2.size()) return false;
 
@@ -39,3 +29,4 @@ int main() {
     return 0;
 }
 anagrams
+
